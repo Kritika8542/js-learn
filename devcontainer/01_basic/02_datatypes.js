@@ -13,7 +13,7 @@ let isMarried = false
 //null = standalone value.  it is represention of nothingness
 //undefined = value is not assigned to variable
 //symbol = unique 
-
+//Sachin
 
 //object 
 
