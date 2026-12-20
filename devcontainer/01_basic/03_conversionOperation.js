@@ -16,14 +16,20 @@
 
 let isLoggedIn = "false"
 let booleanIsLoggedIn = Boolean(isLoggedIn)
-console.log(booleanIsLoggedIn);
+//console.log(booleanIsLoggedIn);
 
 // 1 => true ; 0 => false
 // "" => false 
 // "kritika" => true
 
 
+// Operations 
 
+console.log(3 + "3");
+console.log("3" + 3);
+console.log("2" + "2" + 2);
+console.log("2" + 2 + "2");
+console.log(2 + 2 + "2");
 
 
 
